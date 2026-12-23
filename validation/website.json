@@ -1,7 +1,7 @@
 {
   "repository": "eqwitty-optimize-your-operations",
-  "website_sha256": "5bc2a65a41b4c873489b02d2406b2330107a1f15752a3f3a50aa022d1b9702e3",
-  "master_sha256": "cc63eb45f5e6a6edf73ab09b1fe35766b2aa73d1b83d0323c98dd34f8ab9a5e6",
+  "website_sha256": "0e520fb364580f7864faedc0d356367e8859ea416efbe958d5b97a26886638c4",
+  "master_sha256": "fe3cb646485893b4538accf67931f99b9616fbdacee851670dd1eec36ec8cc0c",
   "required": [
     "AGENTS.md",
     "README.md",
@@ -14,12 +14,12 @@
   ],
   "files_sha256": {
     "AGENTS.md": "d146012e760021d952e0d5021fe970b9b03d33301f8d1633bc55b68e8909906b",
-    "README.md": "02bd61d40c23ca5aa9c5ef1bc46ce85927fb36e4fbeeaff0241c8d200b49d6d9",
-    "prompts/website.md": "5bc2a65a41b4c873489b02d2406b2330107a1f15752a3f3a50aa022d1b9702e3",
-    "prompts/master.md": "cc63eb45f5e6a6edf73ab09b1fe35766b2aa73d1b83d0323c98dd34f8ab9a5e6",
-    "methodology.md": "b6f9caee62ba995050f4f4839b738fd8762fa0a449e5c3a98b68a91be34118d0",
-    "templates/decision-record.md": "8e637065c81a58f12f8b7117575abfebd2a37d6139b1919641a4b73d77c7fa37",
-    "RELEASE.md": "30dbf5a1226a3c758a9c942449fa1d5fa3fced33239872f778291e3986466734",
+    "README.md": "4c8aafb558cf1796b0152b1a749e71fdc8132490a409fc4bc5850806bf1e4884",
+    "prompts/website.md": "0e520fb364580f7864faedc0d356367e8859ea416efbe958d5b97a26886638c4",
+    "prompts/master.md": "fe3cb646485893b4538accf67931f99b9616fbdacee851670dd1eec36ec8cc0c",
+    "methodology.md": "660b0d3df9f2854cb48ad90728295aa596544489c951b6809caf8cfbec866553",
+    "templates/decision-record.md": "ef3cc204f3372dc1d901bd92879b2a683b7c97c0151c5d6ac2273419d6c9968b",
+    "RELEASE.md": "1844a596d164f8c087cd9f0a57e5b22e608ec48cc4a97de1cac0c0bf3a8ac88f",
     "models.md": "9ceae1b6a30d0936a835b4cc6cad3ca31add481400685135fbc6ca09568fd3da"
   }
 }

@@ -10,7 +10,7 @@
 
 Use this method to decide whether to change a process, where to add capacity, or when to keep the current rule. Start with one customer promise. Compare feasible alternatives, check what the change would do to cash, and design a pilot the operating owner can stop.
 
-**[Website prompt](prompts/website.md)** · Copy this version for the guided workflow. It checks the source revision, requests editable outputs and records any access or delivery limits. Use the standalone prompt if you prefer to work offline.
+Copy the [full prompt](prompts/website.md) into a private assistant and add your decision and available records. You can leave the version out. The assistant checks the latest published stable edition by default. If access or verification fails, it can still complete the supported work from the prompt and should explain the limits.
 
 [Copy-ready master prompt](prompts/master.md) · [Operating method](methodology.md) · [Editable worksheets](templates/decision-record.md)
 
@@ -23,7 +23,7 @@ Copy the complete prompt into your AI assistant and add your decision and author
 ```text
 Use this GitHub repository:
 jagdeepisb/eqwitty-optimize-your-operations
-Pin one authorized commit.
+Check the latest stable release unless I specify a revision. Verify its full commit and required files. If unavailable, disclose the gap and ask for the full offline prompt.
 Read prompts/master.md, AGENTS.md,
 methodology.md, models.md and
 templates/decision-record.md.
@@ -57,3 +57,9 @@ Original methodology, educational content, prompts and instructional templates u
 See the [licensing guide](LICENSE.md) for attribution and mixed files, and [notices](NOTICE.md) for credits and third-party rights.
 
 **eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
+
+## Moving bottlenecks and measured costs
+
+Two sequential steps can handle 30 and 40 units per day. Raising the first to 60 only adds ten units of daily capacity. The second step now limits output. No payroll saving follows from that capacity change alone.
+
+Use this fictional check before relying on the editable [decision record](templates/decision-record.md). The [automated example](tests/test_decision_check.py) shows the inputs and expected result.

@@ -63,3 +63,9 @@ Deliver the populated process map, baseline worksheet, opportunity register, mod
 ## Apply the method
 
 Use the [decision record and editable worksheets](templates/decision-record.md), [method selection and small models](models.md), [worked cash decision](examples/worked-example.md), [four decision exercises](examples/operating-decisions.md) and [research register](research/sources.md).
+
+## Verify the decision before handoff
+
+Deliver an editable KPI dashboard linking the baseline to observed volumes, mix, available minutes, queue, rework, throughput, service quality and cash cost. Compare before and after capacity for each stage and each shared resource. Recompute the limiting stage and end-to-end throughput after the proposed change. Test whether the bottleneck moves elsewhere. Distinguish measured savings, estimated savings and unused time. Count cash savings only when spending actually falls. Deduct implementation and recurring costs on their dates. Design a reversible pilot with a named owner, comparison period, test volume, budget, success threshold, quality and safety limits, stop rules and review date.
+
+Compare the expected source count with loaded and processed rows. State all row or event limits. Expand formulas, checks, charts and print ranges for the full dataset or withhold the affected result. Never truncate silently. For each shared figure record source locator, entity, period, currency, unit, claim, output, variance and explanation. Preserve both values when sources disagree. Show what changes the decision.
