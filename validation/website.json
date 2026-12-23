@@ -1,0 +1,25 @@
+{
+  "repository": "eqwitty-optimize-your-operations",
+  "website_sha256": "368c87874726fdc54426abc9d7d7913e08e4d92395dafb76c7484df256cc3df5",
+  "master_sha256": "cc63eb45f5e6a6edf73ab09b1fe35766b2aa73d1b83d0323c98dd34f8ab9a5e6",
+  "required": [
+    "AGENTS.md",
+    "README.md",
+    "prompts/website.md",
+    "prompts/master.md",
+    "methodology.md",
+    "templates/decision-record.md",
+    "RELEASE.md",
+    "models.md"
+  ],
+  "files_sha256": {
+    "AGENTS.md": "d146012e760021d952e0d5021fe970b9b03d33301f8d1633bc55b68e8909906b",
+    "README.md": "905251e762e14210e16cb75ef744489aad90a40e0f1ab150a56cc628a9bcf297",
+    "prompts/website.md": "368c87874726fdc54426abc9d7d7913e08e4d92395dafb76c7484df256cc3df5",
+    "prompts/master.md": "cc63eb45f5e6a6edf73ab09b1fe35766b2aa73d1b83d0323c98dd34f8ab9a5e6",
+    "methodology.md": "b6f9caee62ba995050f4f4839b738fd8762fa0a449e5c3a98b68a91be34118d0",
+    "templates/decision-record.md": "8e637065c81a58f12f8b7117575abfebd2a37d6139b1919641a4b73d77c7fa37",
+    "RELEASE.md": "30dbf5a1226a3c758a9c942449fa1d5fa3fced33239872f778291e3986466734",
+    "models.md": "9ceae1b6a30d0936a835b4cc6cad3ca31add481400685135fbc6ca09568fd3da"
+  }
+}

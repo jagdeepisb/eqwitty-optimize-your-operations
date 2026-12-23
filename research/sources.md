@@ -1,0 +1,14 @@
+# Research and applicability
+
+Public sources consulted 11 December 2026. This register distinguishes the source's scope from how the methodology uses it. All numerical teaching examples are fictional.
+
+| Source and revision | What it supports | Limit when applying it |
+| --- | --- | --- |
+| [J. D. C. Little, A Proof for the Queuing Formula, 1961, Operations Research 9(3)](https://doi.org/10.1287/opre.9.3.383) | Publisher abstract specifies finite means and stationary-process conditions for its proof of L = λW. | It does not predict a service percentile, show that arrivals are Poisson or justify a short-window estimate. The boundary and units checklist is our application. |
+| [Google OR-Tools, CP-SAT Solver, online documentation](https://developers.google.com/optimization/cp/cp_solver) | Integer formulation and distinct optimal, feasible, infeasible, invalid and unknown statuses. | Record the actual tool's termination report. An unbounded linear program is a separate modeling example, outside this CP-SAT status list. No solver execution is implied. |
+| [NIST/SEMATECH e-Handbook, §5.3.3.2, Randomized block designs](https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm) | Blocking can account for specified nuisance factors with comparisons inside blocks. | Blocking cannot remove unmeasured seasonality, spillovers or carryover. Pilot stop rules and owner decisions are our synthesis. |
+| [MIT OpenCourseWare, D-Lab Supply Chains, Fall 2014, lecture index](https://ocw.mit.edu/courses/15-772j-d-lab-supply-chains-fall-2014/pages/lecture-notes/) | Further reading on forecasting, bottlenecks and inventory. | The index was inspected. No lecture-specific derivation or benchmark is attributed to it. |
+
+Public editorial references inspected at fixed revisions: [Eqwitty Open Diligence Standard](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/2cad2ecb0255395776613638009bc22f689953f2/README.md) and [Create a Pitch Deck](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/c5bb6b59744608540c65f203747d0d97ea378f90/README.md). Their evidence labels, revision-pinned invocations and clear separation of computed results from independent qualification inform the presentation. Neither is required to apply the method.
+
+Additional readings consulted on 11 December 2026 include [NIST/SEMATECH e-Handbook §7.3.1.1, Analysis of paired observations](https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm), which motivates naturally matched observations and analysis of within-pair differences. The observed missing-outcome bounds in this guide follow directly from binary counting; they do not use a t distribution or establish a population effect. The [IHI Flowchart tool](https://www.ihi.org/library/tools/flowchart) describes mapping work to understand a process. The shared-resource, dated stock and billing exercises here use independently constructed inputs and arithmetic.

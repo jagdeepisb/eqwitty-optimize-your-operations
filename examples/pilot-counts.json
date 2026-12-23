@@ -1,0 +1,9 @@
+{
+  "minimum_gain_pp": 8,
+  "pairs": [
+    {"id": "A", "current": [13, 7, 0], "policy": [15, 3, 2]},
+    {"id": "B", "current": [14, 6, 0], "policy": [16, 3, 1]},
+    {"id": "C", "current": [12, 8, 0], "policy": [14, 4, 2]},
+    {"id": "D", "current": [17, 3, 0], "policy": [15, 2, 3]}
+  ]
+}
